@@ -1703,3 +1703,27 @@ execucao_em,marca,etapa,rotulo_etapa,total,autonomos,score
 2026-12-03T13:01:47.195790+00:00,Fluxo Denim,atualizacao_status,Atualização do status,73,54,74.0
 2026-12-03T13:01:47.195790+00:00,Fluxo Denim,recebimento_po,Recebimento/confirmação do PO,84,59,70.2
 2026-12-03T13:01:47.195790+00:00,Fluxo Denim,upload_nf,Upload da nota fiscal,68,46,67.6
+2026-12-04T19:31:23.075300+00:00,Alpha Moda,agendamento_coleta,Agendamento da coleta,63,61,96.8
+2026-12-04T19:31:23.075300+00:00,Alpha Moda,atualizacao_status,Atualização do status,80,79,98.8
+2026-12-04T19:31:23.075300+00:00,Alpha Moda,recebimento_po,Recebimento/confirmação do PO,91,86,94.5
+2026-12-04T19:31:23.075300+00:00,Alpha Moda,upload_nf,Upload da nota fiscal,71,69,97.2
+2026-12-04T19:31:23.075300+00:00,Bravo Casa,agendamento_coleta,Agendamento da coleta,57,50,87.7
+2026-12-04T19:31:23.075300+00:00,Bravo Casa,atualizacao_status,Atualização do status,74,62,83.8
+2026-12-04T19:31:23.075300+00:00,Bravo Casa,recebimento_po,Recebimento/confirmação do PO,88,67,76.1
+2026-12-04T19:31:23.075300+00:00,Bravo Casa,upload_nf,Upload da nota fiscal,63,48,76.2
+2026-12-04T19:31:23.075300+00:00,Cedro Kids,agendamento_coleta,Agendamento da coleta,56,38,67.9
+2026-12-04T19:31:23.075300+00:00,Cedro Kids,atualizacao_status,Atualização do status,73,41,56.2
+2026-12-04T19:31:23.075300+00:00,Cedro Kids,recebimento_po,Recebimento/confirmação do PO,86,51,59.3
+2026-12-04T19:31:23.075300+00:00,Cedro Kids,upload_nf,Upload da nota fiscal,66,38,57.6
+2026-12-04T19:31:23.075300+00:00,Delta Sports,agendamento_coleta,Agendamento da coleta,61,26,42.6
+2026-12-04T19:31:23.075300+00:00,Delta Sports,atualizacao_status,Atualização do status,79,38,48.1
+2026-12-04T19:31:23.075300+00:00,Delta Sports,recebimento_po,Recebimento/confirmação do PO,89,36,40.4
+2026-12-04T19:31:23.075300+00:00,Delta Sports,upload_nf,Upload da nota fiscal,69,33,47.8
+2026-12-04T19:31:23.075300+00:00,Eterna Beleza,agendamento_coleta,Agendamento da coleta,56,17,30.4
+2026-12-04T19:31:23.075300+00:00,Eterna Beleza,atualizacao_status,Atualização do status,70,14,20.0
+2026-12-04T19:31:23.075300+00:00,Eterna Beleza,recebimento_po,Recebimento/confirmação do PO,78,22,28.2
+2026-12-04T19:31:23.075300+00:00,Eterna Beleza,upload_nf,Upload da nota fiscal,61,18,29.5
+2026-12-04T19:31:23.075300+00:00,Fluxo Denim,agendamento_coleta,Agendamento da coleta,60,44,73.3
+2026-12-04T19:31:23.075300+00:00,Fluxo Denim,atualizacao_status,Atualização do status,78,56,71.8
+2026-12-04T19:31:23.075300+00:00,Fluxo Denim,recebimento_po,Recebimento/confirmação do PO,89,64,71.9
+2026-12-04T19:31:23.075300+00:00,Fluxo Denim,upload_nf,Upload da nota fiscal,71,49,69.0
