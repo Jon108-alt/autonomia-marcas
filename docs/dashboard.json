@@ -1,19 +1,19 @@
 {
-  "atualizado_em": "2026-12-25T17:27:09.956472+00:00",
+  "atualizado_em": "2026-12-26T16:43:46.022663+00:00",
   "status_atual": [
     {
       "marca": "Alpha Moda",
-      "score_geral": 94.8,
+      "score_geral": 94.9,
       "classificacao": "Autônomo",
       "etapas_medidas": 4,
-      "total_eventos": 277
+      "total_eventos": 262
     },
     {
       "marca": "Bravo Casa",
-      "score_geral": 83.3,
+      "score_geral": 83.2,
       "classificacao": "Parcialmente autônomo",
       "etapas_medidas": 4,
-      "total_eventos": 292
+      "total_eventos": 304
     },
     {
       "marca": "Fluxo Denim",
@@ -24,17 +24,17 @@
     },
     {
       "marca": "Cedro Kids",
-      "score_geral": 63.4,
+      "score_geral": 62.0,
       "classificacao": "Parcialmente autônomo",
       "etapas_medidas": 4,
-      "total_eventos": 280
+      "total_eventos": 276
     },
     {
       "marca": "Delta Sports",
-      "score_geral": 45.0,
+      "score_geral": 44.8,
       "classificacao": "Em treinamento/suporte",
       "etapas_medidas": 4,
-      "total_eventos": 318
+      "total_eventos": 330
     },
     {
       "marca": "Eterna Beleza",
@@ -49,161 +49,161 @@
       "marca": "Alpha Moda",
       "etapa": "agendamento_coleta",
       "rotulo_etapa": "Agendamento da coleta",
-      "total": 52,
-      "autonomos": 48,
-      "internos": 4,
-      "desconhecidos": 0,
-      "score": 92.3
-    },
-    {
-      "marca": "Alpha Moda",
-      "etapa": "atualizacao_status",
-      "rotulo_etapa": "Atualização do status",
-      "total": 78,
-      "autonomos": 76,
-      "internos": 2,
-      "desconhecidos": 0,
-      "score": 97.4
-    },
-    {
-      "marca": "Alpha Moda",
-      "etapa": "recebimento_po",
-      "rotulo_etapa": "Recebimento/confirmação do PO",
-      "total": 87,
-      "autonomos": 82,
-      "internos": 5,
-      "desconhecidos": 0,
-      "score": 94.3
-    },
-    {
-      "marca": "Alpha Moda",
-      "etapa": "upload_nf",
-      "rotulo_etapa": "Upload da nota fiscal",
-      "total": 60,
-      "autonomos": 57,
+      "total": 49,
+      "autonomos": 46,
       "internos": 3,
       "desconhecidos": 0,
-      "score": 95.0
+      "score": 93.9
+    },
+    {
+      "marca": "Alpha Moda",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 74,
+      "autonomos": 72,
+      "internos": 2,
+      "desconhecidos": 0,
+      "score": 97.3
+    },
+    {
+      "marca": "Alpha Moda",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 83,
+      "autonomos": 78,
+      "internos": 5,
+      "desconhecidos": 0,
+      "score": 94.0
+    },
+    {
+      "marca": "Alpha Moda",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 56,
+      "autonomos": 53,
+      "internos": 3,
+      "desconhecidos": 0,
+      "score": 94.6
     },
     {
       "marca": "Bravo Casa",
       "etapa": "agendamento_coleta",
       "rotulo_etapa": "Agendamento da coleta",
-      "total": 56,
-      "autonomos": 48,
-      "internos": 8,
+      "total": 59,
+      "autonomos": 50,
+      "internos": 9,
       "desconhecidos": 0,
-      "score": 85.7
+      "score": 84.7
     },
     {
       "marca": "Bravo Casa",
       "etapa": "atualizacao_status",
       "rotulo_etapa": "Atualização do status",
-      "total": 79,
-      "autonomos": 66,
+      "total": 82,
+      "autonomos": 69,
       "internos": 13,
       "desconhecidos": 0,
-      "score": 83.5
+      "score": 84.1
     },
     {
       "marca": "Bravo Casa",
       "etapa": "recebimento_po",
       "rotulo_etapa": "Recebimento/confirmação do PO",
-      "total": 89,
-      "autonomos": 70,
-      "internos": 19,
+      "total": 92,
+      "autonomos": 72,
+      "internos": 20,
       "desconhecidos": 0,
-      "score": 78.7
+      "score": 78.3
     },
     {
       "marca": "Bravo Casa",
       "etapa": "upload_nf",
       "rotulo_etapa": "Upload da nota fiscal",
-      "total": 68,
-      "autonomos": 58,
+      "total": 71,
+      "autonomos": 61,
       "internos": 10,
       "desconhecidos": 0,
-      "score": 85.3
+      "score": 85.9
     },
     {
       "marca": "Cedro Kids",
       "etapa": "agendamento_coleta",
       "rotulo_etapa": "Agendamento da coleta",
-      "total": 55,
+      "total": 54,
       "autonomos": 34,
-      "internos": 21,
+      "internos": 20,
       "desconhecidos": 0,
-      "score": 61.8
+      "score": 63.0
     },
     {
       "marca": "Cedro Kids",
       "etapa": "atualizacao_status",
       "rotulo_etapa": "Atualização do status",
-      "total": 75,
-      "autonomos": 42,
+      "total": 74,
+      "autonomos": 41,
       "internos": 33,
       "desconhecidos": 0,
-      "score": 56.0
+      "score": 55.4
     },
     {
       "marca": "Cedro Kids",
       "etapa": "recebimento_po",
       "rotulo_etapa": "Recebimento/confirmação do PO",
-      "total": 85,
-      "autonomos": 58,
-      "internos": 27,
+      "total": 84,
+      "autonomos": 55,
+      "internos": 29,
       "desconhecidos": 0,
-      "score": 68.2
+      "score": 65.5
     },
     {
       "marca": "Cedro Kids",
       "etapa": "upload_nf",
       "rotulo_etapa": "Upload da nota fiscal",
-      "total": 65,
-      "autonomos": 44,
-      "internos": 21,
+      "total": 64,
+      "autonomos": 41,
+      "internos": 23,
       "desconhecidos": 0,
-      "score": 67.7
+      "score": 64.1
     },
     {
       "marca": "Delta Sports",
       "etapa": "agendamento_coleta",
       "rotulo_etapa": "Agendamento da coleta",
-      "total": 63,
-      "autonomos": 22,
-      "internos": 41,
+      "total": 66,
+      "autonomos": 23,
+      "internos": 43,
       "desconhecidos": 0,
-      "score": 34.9
+      "score": 34.8
     },
     {
       "marca": "Delta Sports",
       "etapa": "atualizacao_status",
       "rotulo_etapa": "Atualização do status",
-      "total": 84,
-      "autonomos": 37,
-      "internos": 47,
+      "total": 87,
+      "autonomos": 38,
+      "internos": 49,
       "desconhecidos": 0,
-      "score": 44.0
+      "score": 43.7
     },
     {
       "marca": "Delta Sports",
       "etapa": "recebimento_po",
       "rotulo_etapa": "Recebimento/confirmação do PO",
-      "total": 101,
-      "autonomos": 50,
-      "internos": 51,
+      "total": 104,
+      "autonomos": 52,
+      "internos": 52,
       "desconhecidos": 0,
-      "score": 49.5
+      "score": 50.0
     },
     {
       "marca": "Delta Sports",
       "etapa": "upload_nf",
       "rotulo_etapa": "Upload da nota fiscal",
-      "total": 70,
-      "autonomos": 36,
-      "internos": 34,
+      "total": 73,
+      "autonomos": 37,
+      "internos": 36,
       "desconhecidos": 0,
-      "score": 51.4
+      "score": 50.7
     },
     {
       "marca": "Eterna Beleza",
@@ -20374,63 +20374,279 @@
       "total": 74,
       "autonomos": 49,
       "score": 66.2
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Alpha Moda",
+      "etapa": "agendamento_coleta",
+      "rotulo_etapa": "Agendamento da coleta",
+      "total": 49,
+      "autonomos": 46,
+      "score": 93.9
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Alpha Moda",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 74,
+      "autonomos": 72,
+      "score": 97.3
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Alpha Moda",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 83,
+      "autonomos": 78,
+      "score": 94.0
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Alpha Moda",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 56,
+      "autonomos": 53,
+      "score": 94.6
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Bravo Casa",
+      "etapa": "agendamento_coleta",
+      "rotulo_etapa": "Agendamento da coleta",
+      "total": 59,
+      "autonomos": 50,
+      "score": 84.7
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Bravo Casa",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 82,
+      "autonomos": 69,
+      "score": 84.1
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Bravo Casa",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 92,
+      "autonomos": 72,
+      "score": 78.3
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Bravo Casa",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 71,
+      "autonomos": 61,
+      "score": 85.9
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Cedro Kids",
+      "etapa": "agendamento_coleta",
+      "rotulo_etapa": "Agendamento da coleta",
+      "total": 54,
+      "autonomos": 34,
+      "score": 63.0
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Cedro Kids",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 74,
+      "autonomos": 41,
+      "score": 55.4
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Cedro Kids",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 84,
+      "autonomos": 55,
+      "score": 65.5
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Cedro Kids",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 64,
+      "autonomos": 41,
+      "score": 64.1
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Delta Sports",
+      "etapa": "agendamento_coleta",
+      "rotulo_etapa": "Agendamento da coleta",
+      "total": 66,
+      "autonomos": 23,
+      "score": 34.8
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Delta Sports",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 87,
+      "autonomos": 38,
+      "score": 43.7
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Delta Sports",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 104,
+      "autonomos": 52,
+      "score": 50.0
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Delta Sports",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 73,
+      "autonomos": 37,
+      "score": 50.7
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Eterna Beleza",
+      "etapa": "agendamento_coleta",
+      "rotulo_etapa": "Agendamento da coleta",
+      "total": 47,
+      "autonomos": 12,
+      "score": 25.5
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Eterna Beleza",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 66,
+      "autonomos": 18,
+      "score": 27.3
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Eterna Beleza",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 76,
+      "autonomos": 21,
+      "score": 27.6
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Eterna Beleza",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 56,
+      "autonomos": 13,
+      "score": 23.2
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Fluxo Denim",
+      "etapa": "agendamento_coleta",
+      "rotulo_etapa": "Agendamento da coleta",
+      "total": 65,
+      "autonomos": 46,
+      "score": 70.8
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Fluxo Denim",
+      "etapa": "atualizacao_status",
+      "rotulo_etapa": "Atualização do status",
+      "total": 79,
+      "autonomos": 58,
+      "score": 73.4
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Fluxo Denim",
+      "etapa": "recebimento_po",
+      "rotulo_etapa": "Recebimento/confirmação do PO",
+      "total": 83,
+      "autonomos": 72,
+      "score": 86.7
+    },
+    {
+      "execucao_em": "2026-12-26T16:43:46.022663+00:00",
+      "marca": "Fluxo Denim",
+      "etapa": "upload_nf",
+      "rotulo_etapa": "Upload da nota fiscal",
+      "total": 74,
+      "autonomos": 49,
+      "score": 66.2
     }
   ],
   "backoffice": {
-    "total_notas": 393,
-    "aprovadas": 282,
-    "pendentes": 111,
-    "media_total_horas": 94.05,
+    "total_notas": 394,
+    "aprovadas": 280,
+    "pendentes": 114,
+    "media_total_horas": 94.92,
     "por_perna": [
       {
         "perna": "envio_para_avaliacao",
         "rotulo": "Envio da NF → início da avaliação",
-        "amostras": 393,
-        "media_horas": 34.16,
-        "mediana_horas": 32.96,
-        "p90_horas": 62.8
+        "amostras": 394,
+        "media_horas": 34.19,
+        "mediana_horas": 33.03,
+        "p90_horas": 62.51
       },
       {
         "perna": "avaliacao_para_aprovacao",
         "rotulo": "Avaliação → aprovação da NF",
-        "amostras": 282,
-        "media_horas": 60.5,
-        "mediana_horas": 56.43,
-        "p90_horas": 109.8
+        "amostras": 280,
+        "media_horas": 61.09,
+        "mediana_horas": 56.8,
+        "p90_horas": 110.82
       },
       {
         "perna": "total",
         "rotulo": "Total: envio → aprovação",
-        "amostras": 282,
-        "media_horas": 94.05,
-        "mediana_horas": 90.03,
-        "p90_horas": 147.65
+        "amostras": 280,
+        "media_horas": 94.92,
+        "mediana_horas": 90.14,
+        "p90_horas": 148.8
       }
     ],
     "ranking_marcas": [
       {
         "marca": "Eterna Beleza",
         "notas_aprovadas": 42,
-        "media_total_horas": 121.33,
-        "mediana_total_horas": 125.6,
-        "media_envio_avaliacao": 51.73,
-        "media_avaliacao_aprovacao": 69.6
+        "media_total_horas": 124.69,
+        "mediana_total_horas": 127.06,
+        "media_envio_avaliacao": 52.48,
+        "media_avaliacao_aprovacao": 72.21
       },
       {
         "marca": "Delta Sports",
-        "notas_aprovadas": 49,
-        "media_total_horas": 116.59,
+        "notas_aprovadas": 51,
+        "media_total_horas": 116.06,
         "mediana_total_horas": 109.34,
-        "media_envio_avaliacao": 40.2,
-        "media_avaliacao_aprovacao": 76.39
+        "media_envio_avaliacao": 39.93,
+        "media_avaliacao_aprovacao": 76.13
       },
       {
         "marca": "Cedro Kids",
-        "notas_aprovadas": 40,
-        "media_total_horas": 93.7,
-        "mediana_total_horas": 91.6,
-        "media_envio_avaliacao": 34.05,
-        "media_avaliacao_aprovacao": 59.65
+        "notas_aprovadas": 37,
+        "media_total_horas": 93.38,
+        "mediana_total_horas": 89.48,
+        "media_envio_avaliacao": 33.5,
+        "media_avaliacao_aprovacao": 59.87
       },
       {
         "marca": "Fluxo Denim",
@@ -20442,76 +20658,76 @@
       },
       {
         "marca": "Bravo Casa",
-        "notas_aprovadas": 52,
-        "media_total_horas": 80.56,
-        "mediana_total_horas": 79.72,
-        "media_envio_avaliacao": 29.33,
-        "media_avaliacao_aprovacao": 51.23
+        "notas_aprovadas": 55,
+        "media_total_horas": 82.81,
+        "mediana_total_horas": 81.24,
+        "media_envio_avaliacao": 30.19,
+        "media_avaliacao_aprovacao": 52.62
       },
       {
         "marca": "Alpha Moda",
-        "notas_aprovadas": 41,
-        "media_total_horas": 65.3,
-        "mediana_total_horas": 66.04,
-        "media_envio_avaliacao": 17.7,
-        "media_avaliacao_aprovacao": 47.6
+        "notas_aprovadas": 37,
+        "media_total_horas": 62.53,
+        "mediana_total_horas": 62.1,
+        "media_envio_avaliacao": 16.96,
+        "media_avaliacao_aprovacao": 45.57
       }
     ],
     "fila": [
       {
         "status": "Associado",
-        "quantidade": 46,
-        "media_horas_parada": 1387.58,
-        "maior_espera_horas": 3409.77
+        "quantidade": 48,
+        "media_horas_parada": 1344.57,
+        "maior_espera_horas": 3433.04
       },
       {
         "status": "Em avaliação",
         "quantidade": 36,
-        "media_horas_parada": 1509.2,
-        "maior_espera_horas": 3476.26
+        "media_horas_parada": 1532.48,
+        "maior_espera_horas": 3499.53
       },
       {
         "status": "Pendente",
-        "quantidade": 29,
-        "media_horas_parada": 1207.52,
-        "maior_espera_horas": 3404.94
+        "quantidade": 30,
+        "media_horas_parada": 1250.88,
+        "maior_espera_horas": 3428.22
       }
     ],
     "evolucao": [
       {
         "mes": "2026-08",
-        "notas": 48,
-        "media_total_horas": 101.33,
-        "media_envio_avaliacao": 38.64,
-        "media_avaliacao_aprovacao": 62.69
+        "notas": 45,
+        "media_total_horas": 103.8,
+        "media_envio_avaliacao": 39.83,
+        "media_avaliacao_aprovacao": 63.97
       },
       {
         "mes": "2026-09",
-        "notas": 76,
-        "media_total_horas": 92.87,
-        "media_envio_avaliacao": 32.26,
-        "media_avaliacao_aprovacao": 60.61
+        "notas": 74,
+        "media_total_horas": 92.27,
+        "media_envio_avaliacao": 31.88,
+        "media_avaliacao_aprovacao": 60.4
       },
       {
         "mes": "2026-10",
         "notas": 63,
-        "media_total_horas": 99.02,
-        "media_envio_avaliacao": 33.01,
-        "media_avaliacao_aprovacao": 66.01
+        "media_total_horas": 100.04,
+        "media_envio_avaliacao": 32.84,
+        "media_avaliacao_aprovacao": 67.2
       },
       {
         "mes": "2026-11",
-        "notas": 57,
-        "media_total_horas": 85.81,
-        "media_envio_avaliacao": 31.69,
-        "media_avaliacao_aprovacao": 54.12
+        "notas": 58,
+        "media_total_horas": 86.17,
+        "media_envio_avaliacao": 32.57,
+        "media_avaliacao_aprovacao": 53.59
       },
       {
         "mes": "2026-12",
-        "notas": 38,
-        "media_total_horas": 91.31,
-        "media_envio_avaliacao": 33.35,
-        "media_avaliacao_aprovacao": 57.96
+        "notas": 40,
+        "media_total_horas": 94.43,
+        "media_envio_avaliacao": 34.08,
+        "media_avaliacao_aprovacao": 60.35
       }
     ]
   }
